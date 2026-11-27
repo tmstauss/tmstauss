@@ -1,10 +1,10 @@
 
 Hello!
 
+I am currently a Data Systems Engineering Manager at the Mastercard Economics Institute.
+
 I have a passion for programming (e.g., R, JS, Python), data science, and teaching data
 literacy.
-
-I am currently a Data Systems Engineering Manager at the Mastercard Economics Institute.
 
 [![GitHub](https://img.shields.io/github/followers/tmstauss.svg?label=GitHub&style=social)](https://github.com/tmstauss)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn--blueviolet.svg?style=social&logo=linkedin)](https://linkedin.com/in/tanner-stauss)
